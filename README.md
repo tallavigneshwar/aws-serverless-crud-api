@@ -90,3 +90,11 @@ The API has no authentication, so it is for learning only and should not hold re
 
 ## Cleanup
 Delete the API, Lambda function, DynamoDB table and IAM role when finished.
+
+## Author
+
+**Vigneshwar Talla** – **https://github.com/tallavigneshwar**
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
